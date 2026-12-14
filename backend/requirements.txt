@@ -1,0 +1,16 @@
+alembic==1.18.4
+annotated-doc==0.0.6
+annotated-types==0.8.0
+argon2-cffi==25.1.0
+argon2-cffi-bindings==26.2.0
+email-validator==2.4.0
+fastapi==0.162.5
+PyJWT==2.15.1
+pwdlib==0.3.1
+pydantic==2.14.4
+PyMySQL==1.2.4
+python-dotenv==1.2.4
+python-multipart==0.0.20
+SQLAlchemy==2.0.59
+uvicorn==0.54.0
+Pillow==11.1.0
